@@ -1,6 +1,6 @@
 # Clinic Management API
 
-![CI](https://github.com/Olavenko/clinic-management-api/actions/workflows/build.yml/badge.svg)
+![CI](https://github.com/Olavenko/clinic-management-api/actions/workflows/build.yml/badge.svg?branch=main)
 ![Tests](https://img.shields.io/badge/tests-181%20passing-success?logo=dotnet)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?logo=c-sharp&logoColor=white)
 ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?logo=dotnet&logoColor=white)
