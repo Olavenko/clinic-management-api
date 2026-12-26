@@ -78,7 +78,7 @@ something truly unexpected happens, the exception bubbles up to GlobalExceptionH
 
 ## References
 
-- [Result.cs](../../ClinicManagementAPI.Core/Models/Result.cs) — Layer 1 implementation
-- [GlobalExceptionHandler.cs](../../ClinicManagementAPI.Api/Middleware/GlobalExceptionHandler.cs) — Layer 2 implementation
+- [Result.cs](../../../src/ClinicManagementAPI.Core/Models/Result.cs) — Layer 1 implementation
+- [GlobalExceptionHandler.cs](../../../src/ClinicManagementAPI.Api/Middleware/GlobalExceptionHandler.cs) — Layer 2 implementation
 - [ADR 0002](0002-custom-result-pattern.md) — the Result<T> design decision
 - Sprint 1 Checklist, Section 8 (Result Pattern) and Section 10 (Global Error Handling)

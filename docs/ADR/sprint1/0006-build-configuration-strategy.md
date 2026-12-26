@@ -114,7 +114,7 @@ explicit versions.
 
 ## References
 
-- [Directory.Build.props](../../Directory.Build.props) — shared build settings
-- [Directory.Packages.props](../../Directory.Packages.props) — central package versions
-- [.editorconfig](../../.editorconfig) — code style rules enforced by EnforceCodeStyleInBuild
+- [Directory.Build.props](../../../Directory.Build.props) — shared build settings
+- [Directory.Packages.props](../../../Directory.Packages.props) — central package versions
+- [.editorconfig](../../../.editorconfig) — code style rules enforced by EnforceCodeStyleInBuild
 - Sprint 1 Checklist, Section 4 (Directory.Build.props) and Section 5 (CPM)

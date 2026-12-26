@@ -178,7 +178,7 @@ Cancelled  → anything   ❌ (final state)
 - Smart conflict checks that exclude the current appointment during updates (no self-conflict)
 - Graceful null handling for soft-deleted patient/doctor names in appointment responses
 - Default Patient role on registration to prevent privilege escalation
-- Highly tested code with 181 passing unit/integration tests and comprehensive service coverage
+- Highly tested code with 202 passing unit/integration tests and comprehensive service coverage
 - Proper integration testing with WebApplicationFactory spinning up in-memory instances
 - Health Check endpoint for production monitoring readiness
 - OpenAPI + Scalar UI with JWT Bearer security scheme for interactive API documentation
