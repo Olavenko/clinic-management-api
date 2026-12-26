@@ -1,7 +1,8 @@
 ﻿<Project>
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-    <MicrosoftExtensionsVersion>10.0.5</MicrosoftExtensionsVersion>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+    <MicrosoftExtensionsVersion>10.0.16</MicrosoftExtensionsVersion>
   </PropertyGroup>
   <ItemGroup Label="For EF Core.">
     <PackageVersion Include="Microsoft.EntityFrameworkCore" Version="$(MicrosoftExtensionsVersion)" />
@@ -19,6 +20,10 @@
   </ItemGroup>
   <ItemGroup Label="For health checks.">
     <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="$(MicrosoftExtensionsVersion)" />
+  </ItemGroup>
+  <ItemGroup Label="Patched versions of vulnerable transitive packages.">
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
   </ItemGroup>
   <ItemGroup Label="For unit testing.">
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.3.0" />

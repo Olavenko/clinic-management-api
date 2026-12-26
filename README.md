@@ -1,7 +1,7 @@
 # Clinic Management API
 
-![CI](https://github.com/Olavenko/clinic-management-api/actions/workflows/build.yml/badge.svg)
-![Tests](https://img.shields.io/badge/tests-181%20passing-success?logo=dotnet)
+![CI](https://github.com/Olavenko/clinic-management-api/actions/workflows/build.yml/badge.svg?branch=main)
+![Tests](https://img.shields.io/badge/tests-202%20passing-success?logo=dotnet)
 ![C#](https://img.shields.io/badge/c%23-%23239120.svg?logo=c-sharp&logoColor=white)
 ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/EF%20Core-512BD4?logo=dotnet&logoColor=white)
@@ -10,7 +10,7 @@
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?logo=openapi-initiative&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-A RESTful API for managing clinic appointments, patients, and doctors — built with ASP.NET Core Minimal API (.NET 10). Features JWT authentication with refresh tokens, role-based authorization, soft delete, appointment overlap detection, and 181 passing tests.
+A RESTful API for managing clinic appointments, patients, and doctors — built with ASP.NET Core Minimal API (.NET 10). Features JWT authentication with refresh tokens, role-based authorization, soft delete, appointment overlap detection, and 202 passing tests.
 
 ## Table of Contents
 
@@ -32,7 +32,7 @@ A RESTful API for managing clinic appointments, patients, and doctors — built 
 - **Entity Framework Core** + SQL Server
 - **ASP.NET Core Identity** + JWT Bearer Tokens + Refresh Token Rotation
 - **Result Pattern** — business errors as return values, not exceptions
-- **xUnit** — 181 tests (unit + integration) with Coverlet coverage
+- **xUnit** — 202 tests (unit + integration) with Coverlet coverage
 - **GitHub Actions CI** — build + test on every push
 - **OpenAPI** + Scalar UI for interactive API docs
 
@@ -174,7 +174,7 @@ All new registrations default to the **Patient** role.
 
 ## Testing
 
-**181 tests** — all passing. Run with:
+**202 tests** — all passing. Run with:
 
 ```bash
 dotnet test --verbosity normal

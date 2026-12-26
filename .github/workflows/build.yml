@@ -25,5 +25,6 @@ jobs:
 
       - name: Test with coverage
         env:
-          Jwt__Key: ${{ secrets.JWT_KEY }}
+          # Test-only value, not a secret: Dependabot pull requests can't read repository secrets.
+          Jwt__Key: ci-test-only-key-not-used-anywhere-else-0123456789
         run: dotnet test --no-build --collect:"XPlat Code Coverage" --verbosity normal
