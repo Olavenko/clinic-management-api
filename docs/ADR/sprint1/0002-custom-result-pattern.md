@@ -75,6 +75,6 @@ return the appropriate HTTP response.
 
 ## References
 
-- [Result.cs](../../ClinicManagementAPI.Core/Models/Result.cs) — the implementation
+- [Result.cs](../../../src/ClinicManagementAPI.Core/Models/Result.cs) — the implementation
 - [ADR 0003](0003-two-layer-error-handling.md) — how Result<T> works alongside GlobalExceptionHandler
 - Sprint 1 Checklist, Section 8 — Result Pattern

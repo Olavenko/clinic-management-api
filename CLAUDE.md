@@ -51,7 +51,7 @@ All 6 sprints are complete. Project is on `develop` branch, pending final PR to 
 - Sprint 5: Appointments + Business Logic (overlap detection, status transitions) + tests
 - Sprint 6: Polish, Scalar UI, README, coverage review, branching strategy
 
-Total: 181 tests (Unit + Integration). Coverage: AppointmentService 95.2%, AuthService 98.1%, PatientService 99.1%, DoctorService 100%.
+Total: 202 tests (Unit + Integration). Coverage: AppointmentService 95.2%, AuthService 98.1%, PatientService 99.1%, DoctorService 100%.
 
 ## Commands
 

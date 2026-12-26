@@ -86,7 +86,7 @@ existing project reference to Core. No `Api/DTOs/` folder exists.
 
 ## References
 
-- [Core/DTOs/](../../ClinicManagementAPI.Core/DTOs/) — all DTOs organized by feature
-- [IAuthService.cs](../../ClinicManagementAPI.Core/Interfaces/IAuthService.cs) — service interface referencing DTOs from Core
+- [Core/DTOs/](../../../src/ClinicManagementAPI.Core/DTOs/) — all DTOs organized by feature
+- [IAuthService.cs](../../../src/ClinicManagementAPI.Core/Interfaces/IAuthService.cs) — service interface referencing DTOs from Core
 - [ADR 0001](0001-layered-architecture.md) — the 3-project architecture this decision supports
 - Sprint 1 Checklist, Section 7 — original folder structure plan

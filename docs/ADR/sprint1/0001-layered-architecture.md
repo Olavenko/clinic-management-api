@@ -65,6 +65,6 @@ Dependency rule: `Api → Core ← Tests`. Core never references Api.
 
 ## References
 
-- [Directory.Build.props](../../Directory.Build.props) — shared build settings across all 3 projects
-- [ClinicManagementAPI.slnx](../../ClinicManagementAPI.slnx) — solution file listing all projects
+- [Directory.Build.props](../../../Directory.Build.props) — shared build settings across all 3 projects
+- [ClinicManagementAPI.slnx](../../../ClinicManagementAPI.slnx) — solution file listing all projects
 - Sprint 1 Checklist, Section 3 — Solution Structure

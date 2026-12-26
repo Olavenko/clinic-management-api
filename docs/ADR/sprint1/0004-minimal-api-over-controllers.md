@@ -76,7 +76,7 @@ Use **Minimal API** with the following conventions:
 
 ## References
 
-- [AuthEndpoints.cs](../../ClinicManagementAPI.Api/Endpoints/AuthEndpoints.cs) — example endpoint class
-- [PatientEndpoints.cs](../../ClinicManagementAPI.Api/Endpoints/PatientEndpoints.cs) — example with CRUD + pagination
-- [Program.cs](../../ClinicManagementAPI.Api/Program.cs) — endpoint registration
-- [ValidationFilter.cs](../../ClinicManagementAPI.Api/Filters/ValidationFilter.cs) — replaces controller model state validation
+- [AuthEndpoints.cs](../../../src/ClinicManagementAPI.Api/Endpoints/AuthEndpoints.cs) — example endpoint class
+- [PatientEndpoints.cs](../../../src/ClinicManagementAPI.Api/Endpoints/PatientEndpoints.cs) — example with CRUD + pagination
+- [Program.cs](../../../src/ClinicManagementAPI.Api/Program.cs) — endpoint registration
+- [ValidationFilter.cs](../../../src/ClinicManagementAPI.Api/Filters/ValidationFilter.cs) — replaces controller model state validation
